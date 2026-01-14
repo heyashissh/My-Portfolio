@@ -1,0 +1,408 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+background-color: #1e1e1e;
+font-family: sans-serif;
+color: #a0a0a0;
+line-height: 1.6;
+}
+
+.main-container {
+    display: grid;
+    max-width: 1200px;
+    grid-template-columns: 350px 1fr;
+    gap: 50px;
+    padding-top: 40px;
+    margin: auto;
+}
+
+.sidebar{
+    height: 90vh;
+    background-color: #2a2a2a;
+    border: 1px solid #3a3a3a;
+border-radius: 16px;
+padding: 40px;
+
+}
+
+.cv {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.cv a {
+    display: inline-block;
+    padding: 12px 28px;          /* medium size */
+    font-size: 16px;
+    font-weight: 600;
+
+    color: #ffffff;              /* white text */
+    background-color: transparent;
+
+    border: 2px solid #ffffff;   /* white border */
+    border-radius: 10px;
+
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.cv a:hover {
+    background-color: #ffffff;
+    color: #1e1e1e;   /* dark text on hover */
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(255,255,255,0.3);
+}
+
+
+
+
+.main-content {
+background-color: #2a2a2a;
+border: 1px solid #3a3a3a;
+border-radius: 16px;
+padding: 40px;
+}
+
+/* profile */
+.profile {
+    text-align: center;
+}
+
+.profile img{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    border: 1px solid #3a3a3a;
+}
+
+.profile h2{
+font-size: 1.5rem;
+font-weight: 700;
+margin-top: 20px;
+color: rgb(247, 247, 247);
+
+}
+
+.profile p{ 
+    background-color: #1e1e1e;
+    padding: 5px 15px;
+    color: deepskyblue;
+    border: 1px solid burlywood;
+    font-size: 0.8rem;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 10px;
+
+}
+
+
+/* contact information */
+
+.contact {
+    margin: 30px;
+    border-top: 2px solid bisque;
+    padding-top: 20px;
+    
+}
+
+.label {
+    font-weight: 500;
+    font-size: 0.8rem;
+    color: darksalmon;
+}
+
+.value {
+color: bisque;
+text-decoration: none;
+}
+
+.email, .phone{
+margin-bottom: 15px;
+}
+
+/* Social */
+
+.social {
+    margin: 30px;
+    border-top: 2px solid bisque;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.social img{
+    height: 24px;
+    width: 24px;
+    margin: 5px;
+    filter: grayscale(1) invert(0.7);
+    transition: filter 0.3s ease;
+}
+
+.social img:hover{
+    filter: grayscale(0) invert(0);
+}
+
+
+/* Main content*/
+
+/* navigation*/
+
+#navigation{
+    border-bottom: 2px solid #3a3a3a;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    
+}
+nav a{
+    text-decoration: none;
+    color: gray;
+    font-weight: 500;
+    transition: color 0.3s ease
+}
+.active, nav a:hover{
+    color: cornflowerblue;
+}
+
+
+/* About me*/
+.heading{
+    color: rgb(240, 244, 246);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.line{
+    width: 40px;
+    height: 5px;
+    background-color: blue;
+    margin-bottom: 15px;
+}
+.content{
+    text-align: justify;
+}
+
+#about{
+    margin-bottom: 40px;
+}
+
+/*skills*/
+
+.grid-container{
+display: grid;
+grid-template-columns:repeat(auto-fit , minmax(120px, 1fr));
+gap: 20px;
+}
+
+.item{
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #3a3a3a;
+    background-color: #1e1e1e;
+    text-align: center;
+    margin-top: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item img{
+    height: 48px;
+    width: 48px;
+    filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110%) contrast(101%);
+    margin-bottom: 15px;
+}
+
+.item h3{
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.item:hover{
+transform: scale(1.1);
+box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);                            
+ }
+
+ /* Education */  
+ #education{
+    margin-top: 30px;
+ }
+
+ .edtech{
+    position: relative;
+    margin-top: 20px;
+
+}
+
+ .year{
+    font-size: 0.9rem;
+    color: aquamarine;
+    margin-bottom: 5px;
+ }
+
+ .degree{
+    color: beige;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 5px;
+ }
+
+ .college{
+    font-style: italic;
+    color: antiquewhite;
+    margin-bottom: 10px;
+ }
+
+ .work{
+    color: antiquewhite;
+ }
+
+ .edfirst,.edsecond{
+    margin-bottom: 25px;
+    position: relative;
+     padding-left: 25px;
+ }
+.goal{
+    height:15px;
+    width:15px;
+    border-radius: 50%;
+    border:3px solid;
+    background-color: grey;
+    top: 0px;
+    left: 0px;
+    z-index: 10;
+    position: absolute;
+}
+.liner{
+position: absolute;
+width: 2px;
+top: 0px;
+bottom: 0px;
+border: 2px solid white;
+left: 5px;
+z-index: 1;
+}
+
+.project-container{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:25px;
+}
+
+
+
+
+
+/* Page load */
+.sidebar {
+    animation: slideInLeft 0.8s ease forwards;
+}
+
+.main-content {
+    animation: fadeUp 0.9s ease forwards;
+}
+
+@keyframes slideInLeft {
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.profile img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(100,149,237,0.6);
+}
+
+.social img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social img:hover {
+    transform: translateY(-6px) scale(1.15);
+}
+
+
+nav a {
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background: cornflowerblue;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+.item {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.item:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+}
+
+
+.edfirst, .edsecond {
+    animation: fadeLeft 0.8s ease forwards;
+}
+
+@keyframes fadeLeft {
+    from {
+        transform: translateX(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.projects {
+    height: 180px;
+    background: #1e1e1e;
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.projects:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+}
+
+
